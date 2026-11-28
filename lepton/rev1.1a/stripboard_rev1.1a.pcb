@@ -828,6 +828,7 @@ Attribute("PCB::grid::unit" "mil")
 
 
 
+
 Element["" "SIP20N" "CONN101" "unknown" 500.00mil 800.00mil 24.00mil 200.00mil 3 80 ""]
 (
 	Pin[0.0000 0.00mil 80.00mil 10.00mil 86.00mil 35.00mil "1" "1" "square"]
