@@ -1,20 +1,13 @@
-.PHONY: all firmware daemon dashboard dashboard-c clean
+.PHONY: all boards templates clean
 
-all: firmware daemon dashboard-c
+all: boards templates
 
-firmware:
-	$(MAKE) -C firmware
+boards:
+	$(MAKE) -C lepton
 
-daemon:
-	$(MAKE) -C daemon
-
-dashboard-c:
-	$(MAKE) -C dashboard/tui_c
-
-dashboard: dashboard-c
-	./dashboard/run.sh
+templates:
+	python3 docs/templates/generate_templates.py
+	python3 docs/templates/generate_rev1.1a_templates.py
 
 clean:
-	$(MAKE) -C firmware clean
-	$(MAKE) -C daemon clean
-	$(MAKE) -C dashboard/tui_c clean
+	$(MAKE) -C lepton clean
